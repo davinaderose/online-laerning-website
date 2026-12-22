@@ -1,0 +1,186 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+
+}
+nav{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    padding : 20px 10%;
+    background-color : #fff;
+    box-shadow : 0 5px 10px rgba(0,0,0,0.1);
+}
+.logo{
+    font-size : 30px;
+    font-weight : bold;
+    color : #333;
+
+
+}
+nav ul{
+    display : flex;
+    list-style : none;
+}
+nav a{
+    text-decoration : none;
+    color : #333;
+    padding : 0 15px;
+    font-size : 18px;
+}
+button{
+    padding : 10px 20px;
+    background-color : #333;
+    color : #fff;
+    border : none;
+    border-radius : 5px;
+    cursor : pointer;
+}
+.hero{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    height : 80vh;
+    background-image : url('https://images.unsplash.com/photo-1581091870620-3c8f1e6b9f5d');
+    background-size : cover;
+    background-position : center;
+}   
+.hero-content{
+    width : 60%;
+    text-align : center;
+}
+.hero-content h1{
+    font-size : 50px;
+    color : #fff;
+    margin-bottom : 20px;
+}
+.hero-content p{
+    font-size : 20px;
+    color : #fff;
+    margin-bottom : 30px;
+}
+.heri image img{
+    width : 100%;
+    height : auto;
+}
+.categories{
+    display : flex;
+    justify-content : space-around;
+    padding : 50px 10%;
+}
+.categories h2{
+    font-size : 30px;
+    color : #333;
+    margin-bottom : 20px;
+}
+.category container{
+    width : 30%;
+    text-align : center;
+}
+.category-card{
+    box-shadow : 0 5px 10px rgba(0,0,0,0.1);
+    padding : 20px;
+    border-radius : 10px;
+    transition : transform 0.3s ease;
+}
+.category -card h3{
+    font-size : 20px;
+    color : #333;
+    margin-bottom : 10px;
+}
+.category-card p{
+    font-size : 16px;
+    color : #666;
+}
+.courses{
+    padding : 50px 10%;
+}
+.courses h2{
+    font-size : 30px;
+    color : #333;
+    margin-bottom : 20px;
+}
+.course-container{
+    display : flex;
+    justify-content : space-around;
+    flex-wrap : wrap;
+}
+.course-card{
+    width : 30%;
+    box-shadow : 0 5px 10px rgba(0,0,0,0.1);
+    padding : 20px;
+    border-radius : 10px;
+    margin-bottom : 20px;
+}
+.course-card img{
+    width : 100%;
+    height : auto;
+    border-radius : 10px;
+    margin-bottom : 10px;
+}
+.course-card h3{
+    font-size : 20px;
+    color : #333;
+    margin-bottom : 10px;
+}
+.course-card p{
+    font-size : 16px;
+    color : #666;
+}
+.categories .category-card:hover{
+    transform : translateY(-10px);
+}
+footer{
+    background-color : #333;
+    color : #fff;
+    padding : 20px 10%;
+    text-align : center;
+}
+footer p{
+    font-size : 16px;
+}
+footer a{
+    color : #fff;
+    text-decoration : none;
+}
+footer-container{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+}
+footer-container h3{
+    font-size : 20px;
+    margin-bottom : 10px;
+}
+@media (max-width : 768px){
+    nav{
+        flex-direction : column;
+    }
+    nav ul{
+        flex-direction : column;
+        margin-top : 10px;
+    }
+    .hero-content{
+        width : 80%;
+    }
+    .categories{
+        flex-direction : column;
+    }
+    .category-container{
+        width : 80%;
+        margin-bottom : 20px;
+    }
+    .courses{
+        padding : 50px 5%;
+    }
+    .course-card{
+        width : 80%;
+        margin-bottom : 20px;
+   }
+   .footer-container{
+        flex-direction : column;
+    }
+    
+}
+
