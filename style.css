@@ -181,5 +181,9 @@ footer-container h3{
    .footer-container{
         flex-direction : column;
     }
+    body{
+        background-color: yellow !
+    important;
+    }
     
 }
